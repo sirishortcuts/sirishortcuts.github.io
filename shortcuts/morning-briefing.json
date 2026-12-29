@@ -1,0 +1,27 @@
+{
+  "name": "Morning briefing",
+  "category": "Daily",
+  "description": "Hear the weather and today's events.",
+  "devices": [
+    "iPhone",
+    "iPad"
+  ],
+  "steps": [
+    {
+      "action": "Get Current Weather"
+    },
+    {
+      "action": "Find Calendar Events",
+      "detail": "Add a filter: Start Date is today. Sort by Start Date."
+    },
+    {
+      "action": "Text",
+      "detail": "Write a sentence using the weather and the event titles."
+    },
+    {
+      "action": "Speak Text",
+      "detail": "Speak the Text from the step above."
+    }
+  ],
+  "tip": "Run it from a personal automation when your alarm is stopped."
+}

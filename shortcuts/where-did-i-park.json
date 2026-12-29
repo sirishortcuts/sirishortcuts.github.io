@@ -1,0 +1,27 @@
+{
+  "name": "Where did I park",
+  "category": "Travel",
+  "description": "Save your parking spot, then find it again.",
+  "devices": [
+    "iPhone"
+  ],
+  "steps": [
+    {
+      "action": "Choose from Menu",
+      "detail": "Two options: Save spot and Find car."
+    },
+    {
+      "action": "Set Parked Car",
+      "detail": "Under Save spot. Use Current Location."
+    },
+    {
+      "action": "Get Parked Car Location",
+      "detail": "Under Find car."
+    },
+    {
+      "action": "Open Directions",
+      "detail": "Under Find car. Use walking directions to the parked car."
+    }
+  ],
+  "tip": "You need an open view of the sky for a good location. It may be off in a garage."
+}

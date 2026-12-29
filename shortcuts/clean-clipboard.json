@@ -1,0 +1,23 @@
+{
+  "name": "Plain text paste",
+  "category": "Work",
+  "description": "Strip formatting from copied text.",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Mac"
+  ],
+  "steps": [
+    {
+      "action": "Get Clipboard"
+    },
+    {
+      "action": "Get Text from Input",
+      "detail": "Use the Clipboard."
+    },
+    {
+      "action": "Copy to Clipboard"
+    }
+  ],
+  "tip": "Add a keyboard shortcut on a Mac."
+}

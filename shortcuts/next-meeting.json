@@ -1,0 +1,25 @@
+{
+  "name": "What's my next meeting",
+  "category": "Work",
+  "description": "Hear your next event and when it starts.",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch"
+  ],
+  "steps": [
+    {
+      "action": "Get Upcoming Events",
+      "detail": "Get one event."
+    },
+    {
+      "action": "Get Time Between Dates",
+      "detail": "From Current Date to the event's Start Date, in minutes."
+    },
+    {
+      "action": "Show Result",
+      "detail": "Write: [Title] in [Time] minutes."
+    }
+  ],
+  "tip": "Siri reads the result aloud when you run it by voice."
+}

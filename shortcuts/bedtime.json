@@ -1,0 +1,27 @@
+{
+  "name": "Bedtime",
+  "category": "Home",
+  "description": "Quiet the phone and set tomorrow's alarm.",
+  "devices": [
+    "iPhone"
+  ],
+  "steps": [
+    {
+      "action": "Set Focus",
+      "detail": "Turn Sleep or Do Not Disturb on."
+    },
+    {
+      "action": "Set Brightness",
+      "detail": "Choose a low level."
+    },
+    {
+      "action": "Set Volume",
+      "detail": "Choose a low level."
+    },
+    {
+      "action": "Create Alarm",
+      "detail": "Ask Each Time for the time, if it changes."
+    }
+  ],
+  "tip": "Alarms ignore the media volume, but check your ringer and alerts volume."
+}

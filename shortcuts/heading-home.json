@@ -1,0 +1,23 @@
+{
+  "name": "Heading home",
+  "category": "Travel",
+  "description": "Text someone your arrival time.",
+  "devices": [
+    "iPhone"
+  ],
+  "steps": [
+    {
+      "action": "Get Travel Time",
+      "detail": "From Current Location to your home address."
+    },
+    {
+      "action": "Text",
+      "detail": "Write: On my way, home in about [Travel Time]."
+    },
+    {
+      "action": "Send Message",
+      "detail": "Pick the person. Turn off Show When Run if you don't want to confirm."
+    }
+  ],
+  "tip": "Leave Show When Run on until you trust it."
+}

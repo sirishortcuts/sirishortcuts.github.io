@@ -1,0 +1,27 @@
+{
+  "name": "Join screenshots",
+  "category": "Photos",
+  "description": "Stitch screenshots into one tall image.",
+  "devices": [
+    "iPhone",
+    "iPad"
+  ],
+  "steps": [
+    {
+      "action": "Find Photos",
+      "detail": "Filter: is a Screenshot. Sort by Creation Date, latest first, and set a limit."
+    },
+    {
+      "action": "Choose from List",
+      "detail": "Turn on Select Multiple."
+    },
+    {
+      "action": "Combine Images",
+      "detail": "Vertically."
+    },
+    {
+      "action": "Save to Photo Album"
+    }
+  ],
+  "tip": "Pick them in the order they should appear."
+}

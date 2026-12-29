@@ -1,0 +1,26 @@
+{
+  "name": "Save my battery",
+  "category": "Daily",
+  "description": "Cut power use in one go.",
+  "devices": [
+    "iPhone"
+  ],
+  "steps": [
+    {
+      "action": "Set Low Power Mode",
+      "detail": "On."
+    },
+    {
+      "action": "Set Brightness",
+      "detail": "About a third."
+    },
+    {
+      "action": "Get Battery Level"
+    },
+    {
+      "action": "Show Result",
+      "detail": "Write: Battery at [Battery Level]%."
+    }
+  ],
+  "tip": "Run it from a personal automation when the battery falls below a set level."
+}

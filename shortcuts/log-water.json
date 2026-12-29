@@ -1,0 +1,20 @@
+{
+  "name": "Log water",
+  "category": "Health",
+  "description": "Add a drink to the Health app.",
+  "devices": [
+    "iPhone",
+    "Apple Watch"
+  ],
+  "steps": [
+    {
+      "action": "Choose from Menu",
+      "detail": "Glass, Bottle."
+    },
+    {
+      "action": "Log Health Sample",
+      "detail": "Under each option. Choose Water and the amount."
+    }
+  ],
+  "tip": "Allow access to Health the first time you run it."
+}

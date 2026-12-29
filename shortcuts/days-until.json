@@ -1,0 +1,26 @@
+{
+  "name": "Days until",
+  "category": "Fun",
+  "description": "Count the days to a date you choose.",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch",
+    "Mac"
+  ],
+  "steps": [
+    {
+      "action": "Date",
+      "detail": "Set it to the day you're counting to."
+    },
+    {
+      "action": "Get Time Between Dates",
+      "detail": "From Current Date to that date, in days."
+    },
+    {
+      "action": "Show Result",
+      "detail": "Write: [Time] days to go."
+    }
+  ],
+  "tip": "Duplicate it for each date you care about."
+}

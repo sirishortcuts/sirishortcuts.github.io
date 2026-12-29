@@ -1,0 +1,19 @@
+{
+  "name": "Show it big",
+  "category": "Accessibility",
+  "description": "Turn typed or spoken words into large text to show someone.",
+  "devices": [
+    "iPhone",
+    "iPad"
+  ],
+  "steps": [
+    {
+      "action": "Dictate Text"
+    },
+    {
+      "action": "Show Result",
+      "detail": "Show the Dictated Text."
+    }
+  ],
+  "tip": "Turn on Larger Text in Settings to make the result bigger."
+}

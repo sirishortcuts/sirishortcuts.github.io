@@ -1,0 +1,36 @@
+{
+  "name": "Split the bill",
+  "category": "Money",
+  "description": "Work out each person's share with tip.",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch"
+  ],
+  "steps": [
+    {
+      "action": "Ask for Input",
+      "detail": "Number: What is the total?"
+    },
+    {
+      "action": "Ask for Input",
+      "detail": "Number: What tip percentage?"
+    },
+    {
+      "action": "Ask for Input",
+      "detail": "Number: How many people?"
+    },
+    {
+      "action": "Calculate Expression",
+      "detail": "Total × (1 + Tip ÷ 100) ÷ People, using the three answers."
+    },
+    {
+      "action": "Round Number",
+      "detail": "Round to the hundredths place."
+    },
+    {
+      "action": "Show Result"
+    }
+  ],
+  "tip": "Rename each answer variable, so the expression is easy to read."
+}

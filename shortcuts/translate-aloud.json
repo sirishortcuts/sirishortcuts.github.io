@@ -1,0 +1,23 @@
+{
+  "name": "Translate aloud",
+  "category": "Travel",
+  "description": "Say something and have it spoken in another language.",
+  "devices": [
+    "iPhone",
+    "iPad"
+  ],
+  "steps": [
+    {
+      "action": "Dictate Text"
+    },
+    {
+      "action": "Translate Text",
+      "detail": "Choose the language you need."
+    },
+    {
+      "action": "Speak Text",
+      "detail": "Pick a voice in the same language."
+    }
+  ],
+  "tip": "Download the languages in the Translate app first if you'll be offline."
+}

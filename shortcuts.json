@@ -1,0 +1,539 @@
+{
+ "categories": [
+  "Daily",
+  "Home",
+  "Travel",
+  "Work",
+  "Health",
+  "Money",
+  "Photos",
+  "Accessibility",
+  "Fun"
+ ],
+ "devices": [
+  "iPhone",
+  "iPad",
+  "Apple Watch",
+  "Mac"
+ ],
+ "shortcuts": [
+  {
+   "id": "bedtime",
+   "name": "Bedtime",
+   "category": "Home",
+   "description": "Quiet the phone and set tomorrow's alarm.",
+   "devices": [
+    "iPhone"
+   ],
+   "steps": [
+    {
+     "action": "Set Focus",
+     "detail": "Turn Sleep or Do Not Disturb on."
+    },
+    {
+     "action": "Set Brightness",
+     "detail": "Choose a low level."
+    },
+    {
+     "action": "Set Volume",
+     "detail": "Choose a low level."
+    },
+    {
+     "action": "Create Alarm",
+     "detail": "Ask Each Time for the time, if it changes."
+    }
+   ],
+   "tip": "Alarms ignore the media volume, but check your ringer and alerts volume."
+  },
+  {
+   "id": "days-until",
+   "name": "Days until",
+   "category": "Fun",
+   "description": "Count the days to a date you choose.",
+   "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch",
+    "Mac"
+   ],
+   "steps": [
+    {
+     "action": "Date",
+     "detail": "Set it to the day you're counting to."
+    },
+    {
+     "action": "Get Time Between Dates",
+     "detail": "From Current Date to that date, in days."
+    },
+    {
+     "action": "Show Result",
+     "detail": "Write: [Time] days to go."
+    }
+   ],
+   "tip": "Duplicate it for each date you care about."
+  },
+  {
+   "id": "decide-for-me",
+   "name": "Decide for me",
+   "category": "Fun",
+   "description": "Pick a random answer from your own list.",
+   "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch",
+    "Mac"
+   ],
+   "steps": [
+    {
+     "action": "List",
+     "detail": "Add your options, such as dinner ideas."
+    },
+    {
+     "action": "Get Item from List",
+     "detail": "Random Item."
+    },
+    {
+     "action": "Show Result"
+    }
+   ],
+   "tip": "Keep one copy for dinners and another for films."
+  },
+  {
+   "id": "focus-session",
+   "name": "Focus session",
+   "category": "Work",
+   "description": "Silence notifications and start a timer.",
+   "devices": [
+    "iPhone",
+    "iPad"
+   ],
+   "steps": [
+    {
+     "action": "Set Focus",
+     "detail": "Turn Work on for one hour, or until you turn it off."
+    },
+    {
+     "action": "Start Timer",
+     "detail": "25 minutes."
+    },
+    {
+     "action": "Play Music",
+     "detail": "Optional. Pick an instrumental playlist."
+    }
+   ],
+   "tip": "Focus can sync to your other devices from Settings."
+  },
+  {
+   "id": "wifi-guest-qr",
+   "name": "Guest Wi-Fi code",
+   "category": "Home",
+   "description": "Show a QR code that joins your guest network.",
+   "devices": [
+    "iPhone",
+    "iPad",
+    "Mac"
+   ],
+   "steps": [
+    {
+     "action": "Text",
+     "detail": "WIFI:T:WPA;S:NetworkName;P:Password;;"
+    },
+    {
+     "action": "Generate QR Code"
+    },
+    {
+     "action": "Quick Look"
+    }
+   ],
+   "tip": "The password is stored in the shortcut. Remove it before you share a copy."
+  },
+  {
+   "id": "heading-home",
+   "name": "Heading home",
+   "category": "Travel",
+   "description": "Text someone your arrival time.",
+   "devices": [
+    "iPhone"
+   ],
+   "steps": [
+    {
+     "action": "Get Travel Time",
+     "detail": "From Current Location to your home address."
+    },
+    {
+     "action": "Text",
+     "detail": "Write: On my way, home in about [Travel Time]."
+    },
+    {
+     "action": "Send Message",
+     "detail": "Pick the person. Turn off Show When Run if you don't want to confirm."
+    }
+   ],
+   "tip": "Leave Show When Run on until you trust it."
+  },
+  {
+   "id": "combine-screenshots",
+   "name": "Join screenshots",
+   "category": "Photos",
+   "description": "Stitch screenshots into one tall image.",
+   "devices": [
+    "iPhone",
+    "iPad"
+   ],
+   "steps": [
+    {
+     "action": "Find Photos",
+     "detail": "Filter: is a Screenshot. Sort by Creation Date, latest first, and set a limit."
+    },
+    {
+     "action": "Choose from List",
+     "detail": "Turn on Select Multiple."
+    },
+    {
+     "action": "Combine Images",
+     "detail": "Vertically."
+    },
+    {
+     "action": "Save to Photo Album"
+    }
+   ],
+   "tip": "Pick them in the order they should appear."
+  },
+  {
+   "id": "log-water",
+   "name": "Log water",
+   "category": "Health",
+   "description": "Add a drink to the Health app.",
+   "devices": [
+    "iPhone",
+    "Apple Watch"
+   ],
+   "steps": [
+    {
+     "action": "Choose from Menu",
+     "detail": "Glass, Bottle."
+    },
+    {
+     "action": "Log Health Sample",
+     "detail": "Under each option. Choose Water and the amount."
+    }
+   ],
+   "tip": "Allow access to Health the first time you run it."
+  },
+  {
+   "id": "morning-briefing",
+   "name": "Morning briefing",
+   "category": "Daily",
+   "description": "Hear the weather and today's events.",
+   "devices": [
+    "iPhone",
+    "iPad"
+   ],
+   "steps": [
+    {
+     "action": "Get Current Weather"
+    },
+    {
+     "action": "Find Calendar Events",
+     "detail": "Add a filter: Start Date is today. Sort by Start Date."
+    },
+    {
+     "action": "Text",
+     "detail": "Write a sentence using the weather and the event titles."
+    },
+    {
+     "action": "Speak Text",
+     "detail": "Speak the Text from the step above."
+    }
+   ],
+   "tip": "Run it from a personal automation when your alarm is stopped."
+  },
+  {
+   "id": "quick-note",
+   "name": "Note this down",
+   "category": "Daily",
+   "description": "Dictate a thought into one running note.",
+   "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch"
+   ],
+   "steps": [
+    {
+     "action": "Dictate Text"
+    },
+    {
+     "action": "Format Date",
+     "detail": "Use Current Date, with a short date and time."
+    },
+    {
+     "action": "Text",
+     "detail": "Put the formatted date, a dash and the dictated text on one line."
+    },
+    {
+     "action": "Append to Note",
+     "detail": "Choose the note that collects your thoughts."
+    }
+   ],
+   "tip": "Create the note first, so there is something to append to."
+  },
+  {
+   "id": "scan-to-pdf",
+   "name": "Photos to PDF",
+   "category": "Work",
+   "description": "Turn chosen photos into one PDF.",
+   "devices": [
+    "iPhone",
+    "iPad"
+   ],
+   "steps": [
+    {
+     "action": "Select Photos",
+     "detail": "Turn on Select Multiple."
+    },
+    {
+     "action": "Make PDF"
+    },
+    {
+     "action": "Save File",
+     "detail": "Ask where to save."
+    }
+   ],
+   "tip": "For paper pages, the scanner in the Notes app straightens edges for you."
+  },
+  {
+   "id": "clean-clipboard",
+   "name": "Plain text paste",
+   "category": "Work",
+   "description": "Strip formatting from copied text.",
+   "devices": [
+    "iPhone",
+    "iPad",
+    "Mac"
+   ],
+   "steps": [
+    {
+     "action": "Get Clipboard"
+    },
+    {
+     "action": "Get Text from Input",
+     "detail": "Use the Clipboard."
+    },
+    {
+     "action": "Copy to Clipboard"
+    }
+   ],
+   "tip": "Add a keyboard shortcut on a Mac."
+  },
+  {
+   "id": "read-text-aloud",
+   "name": "Read this photo aloud",
+   "category": "Accessibility",
+   "description": "Take a photo of a sign or page and hear it.",
+   "devices": [
+    "iPhone",
+    "iPad"
+   ],
+   "steps": [
+    {
+     "action": "Take Photo",
+     "detail": "Back camera, one photo."
+    },
+    {
+     "action": "Extract Text from Image"
+    },
+    {
+     "action": "Speak Text",
+     "detail": "Turn on Wait Until Finished."
+    }
+   ],
+   "tip": "Don't rely on it for medicine labels or safety notices."
+  },
+  {
+   "id": "low-battery-mode",
+   "name": "Save my battery",
+   "category": "Daily",
+   "description": "Cut power use in one go.",
+   "devices": [
+    "iPhone"
+   ],
+   "steps": [
+    {
+     "action": "Set Low Power Mode",
+     "detail": "On."
+    },
+    {
+     "action": "Set Brightness",
+     "detail": "About a third."
+    },
+    {
+     "action": "Get Battery Level"
+    },
+    {
+     "action": "Show Result",
+     "detail": "Write: Battery at [Battery Level]%."
+    }
+   ],
+   "tip": "Run it from a personal automation when the battery falls below a set level."
+  },
+  {
+   "id": "big-text",
+   "name": "Show it big",
+   "category": "Accessibility",
+   "description": "Turn typed or spoken words into large text to show someone.",
+   "devices": [
+    "iPhone",
+    "iPad"
+   ],
+   "steps": [
+    {
+     "action": "Dictate Text"
+    },
+    {
+     "action": "Show Result",
+     "detail": "Show the Dictated Text."
+    }
+   ],
+   "tip": "Turn on Larger Text in Settings to make the result bigger."
+  },
+  {
+   "id": "split-the-bill",
+   "name": "Split the bill",
+   "category": "Money",
+   "description": "Work out each person's share with tip.",
+   "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch"
+   ],
+   "steps": [
+    {
+     "action": "Ask for Input",
+     "detail": "Number: What is the total?"
+    },
+    {
+     "action": "Ask for Input",
+     "detail": "Number: What tip percentage?"
+    },
+    {
+     "action": "Ask for Input",
+     "detail": "Number: How many people?"
+    },
+    {
+     "action": "Calculate Expression",
+     "detail": "Total × (1 + Tip ÷ 100) ÷ People, using the three answers."
+    },
+    {
+     "action": "Round Number",
+     "detail": "Round to the hundredths place."
+    },
+    {
+     "action": "Show Result"
+    }
+   ],
+   "tip": "Rename each answer variable, so the expression is easy to read."
+  },
+  {
+   "id": "translate-aloud",
+   "name": "Translate aloud",
+   "category": "Travel",
+   "description": "Say something and have it spoken in another language.",
+   "devices": [
+    "iPhone",
+    "iPad"
+   ],
+   "steps": [
+    {
+     "action": "Dictate Text"
+    },
+    {
+     "action": "Translate Text",
+     "detail": "Choose the language you need."
+    },
+    {
+     "action": "Speak Text",
+     "detail": "Pick a voice in the same language."
+    }
+   ],
+   "tip": "Download the languages in the Translate app first if you'll be offline."
+  },
+  {
+   "id": "next-meeting",
+   "name": "What's my next meeting",
+   "category": "Work",
+   "description": "Hear your next event and when it starts.",
+   "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch"
+   ],
+   "steps": [
+    {
+     "action": "Get Upcoming Events",
+     "detail": "Get one event."
+    },
+    {
+     "action": "Get Time Between Dates",
+     "detail": "From Current Date to the event's Start Date, in minutes."
+    },
+    {
+     "action": "Show Result",
+     "detail": "Write: [Title] in [Time] minutes."
+    }
+   ],
+   "tip": "Siri reads the result aloud when you run it by voice."
+  },
+  {
+   "id": "what-song",
+   "name": "What's this song",
+   "category": "Fun",
+   "description": "Identify music and keep the title in a note.",
+   "devices": [
+    "iPhone",
+    "iPad"
+   ],
+   "steps": [
+    {
+     "action": "Recognize Music"
+    },
+    {
+     "action": "Text",
+     "detail": "Use the title and artist from the result."
+    },
+    {
+     "action": "Append to Note",
+     "detail": "Choose a note for songs."
+    }
+   ],
+   "tip": "Hold the phone near the speaker for a few seconds."
+  },
+  {
+   "id": "where-did-i-park",
+   "name": "Where did I park",
+   "category": "Travel",
+   "description": "Save your parking spot, then find it again.",
+   "devices": [
+    "iPhone"
+   ],
+   "steps": [
+    {
+     "action": "Choose from Menu",
+     "detail": "Two options: Save spot and Find car."
+    },
+    {
+     "action": "Set Parked Car",
+     "detail": "Under Save spot. Use Current Location."
+    },
+    {
+     "action": "Get Parked Car Location",
+     "detail": "Under Find car."
+    },
+    {
+     "action": "Open Directions",
+     "detail": "Under Find car. Use walking directions to the parked car."
+    }
+   ],
+   "tip": "You need an open view of the sky for a good location. It may be off in a garage."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Guest Wi-Fi code",
+  "category": "Home",
+  "description": "Show a QR code that joins your guest network.",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Mac"
+  ],
+  "steps": [
+    {
+      "action": "Text",
+      "detail": "WIFI:T:WPA;S:NetworkName;P:Password;;"
+    },
+    {
+      "action": "Generate QR Code"
+    },
+    {
+      "action": "Quick Look"
+    }
+  ],
+  "tip": "The password is stored in the shortcut. Remove it before you share a copy."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Read this photo aloud",
+  "category": "Accessibility",
+  "description": "Take a photo of a sign or page and hear it.",
+  "devices": [
+    "iPhone",
+    "iPad"
+  ],
+  "steps": [
+    {
+      "action": "Take Photo",
+      "detail": "Back camera, one photo."
+    },
+    {
+      "action": "Extract Text from Image"
+    },
+    {
+      "action": "Speak Text",
+      "detail": "Turn on Wait Until Finished."
+    }
+  ],
+  "tip": "Don't rely on it for medicine labels or safety notices."
+}

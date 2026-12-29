@@ -1,0 +1,24 @@
+{
+  "name": "Focus session",
+  "category": "Work",
+  "description": "Silence notifications and start a timer.",
+  "devices": [
+    "iPhone",
+    "iPad"
+  ],
+  "steps": [
+    {
+      "action": "Set Focus",
+      "detail": "Turn Work on for one hour, or until you turn it off."
+    },
+    {
+      "action": "Start Timer",
+      "detail": "25 minutes."
+    },
+    {
+      "action": "Play Music",
+      "detail": "Optional. Pick an instrumental playlist."
+    }
+  ],
+  "tip": "Focus can sync to your other devices from Settings."
+}

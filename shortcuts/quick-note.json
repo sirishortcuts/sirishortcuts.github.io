@@ -1,0 +1,28 @@
+{
+  "name": "Note this down",
+  "category": "Daily",
+  "description": "Dictate a thought into one running note.",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch"
+  ],
+  "steps": [
+    {
+      "action": "Dictate Text"
+    },
+    {
+      "action": "Format Date",
+      "detail": "Use Current Date, with a short date and time."
+    },
+    {
+      "action": "Text",
+      "detail": "Put the formatted date, a dash and the dictated text on one line."
+    },
+    {
+      "action": "Append to Note",
+      "detail": "Choose the note that collects your thoughts."
+    }
+  ],
+  "tip": "Create the note first, so there is something to append to."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Decide for me",
+  "category": "Fun",
+  "description": "Pick a random answer from your own list.",
+  "devices": [
+    "iPhone",
+    "iPad",
+    "Apple Watch",
+    "Mac"
+  ],
+  "steps": [
+    {
+      "action": "List",
+      "detail": "Add your options, such as dinner ideas."
+    },
+    {
+      "action": "Get Item from List",
+      "detail": "Random Item."
+    },
+    {
+      "action": "Show Result"
+    }
+  ],
+  "tip": "Keep one copy for dinners and another for films."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Photos to PDF",
+  "category": "Work",
+  "description": "Turn chosen photos into one PDF.",
+  "devices": [
+    "iPhone",
+    "iPad"
+  ],
+  "steps": [
+    {
+      "action": "Select Photos",
+      "detail": "Turn on Select Multiple."
+    },
+    {
+      "action": "Make PDF"
+    },
+    {
+      "action": "Save File",
+      "detail": "Ask where to save."
+    }
+  ],
+  "tip": "For paper pages, the scanner in the Notes app straightens edges for you."
+}

@@ -1,0 +1,23 @@
+{
+  "name": "What's this song",
+  "category": "Fun",
+  "description": "Identify music and keep the title in a note.",
+  "devices": [
+    "iPhone",
+    "iPad"
+  ],
+  "steps": [
+    {
+      "action": "Recognize Music"
+    },
+    {
+      "action": "Text",
+      "detail": "Use the title and artist from the result."
+    },
+    {
+      "action": "Append to Note",
+      "detail": "Choose a note for songs."
+    }
+  ],
+  "tip": "Hold the phone near the speaker for a few seconds."
+}
